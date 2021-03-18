@@ -10,7 +10,7 @@ PICTURE
 
 **Hee Wee Yang**
 
-PICTURE
+![Clement](https://github.com/Ricktheson/Minecraft/blob/main/Pictures/Clement.jpeg)
 2nd Year, 1st Sem IT Student...
 
 **Rickson Lee Soon**
