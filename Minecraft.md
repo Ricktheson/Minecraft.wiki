@@ -38,3 +38,12 @@ Minecraft has a unique visual style. Unlike other modern games which have upgrad
 
 # Game Screen Flow
 ![](https://github.com/Ricktheson/Minecraft/blob/main/Pictures/Game%20Screen%20Flow.jpg)
+
+# User Interface
+![Inventory Screen](https://github.com/Ricktheson/Minecraft/blob/main/Pictures/as.png)
+
+In the inventory menu, the sections of the menu are divided into four parts: the armour section, the crafting section, the main inventory and the quick inventory section. Items from any part of the menu can be dragged to any other section; either to be equipped, stored or crafted. When clicked and held, the items will follow the cursor to be dragged and dropped into a relevant slot when depressed. A click sound will also play upon clicking and dropping as a form of feedback.
+
+![](https://github.com/Ricktheson/Minecraft/blob/main/Pictures/cxc.jpg)
+
+The ingame screen in Minecraft provides a wide view for the player to see the game world. The lower part of the screen contains hearts to indicate the player’s life, armour symbols to indiciate the player’s armour health, and the quick equip bar for the relevant materials needed by the player. When the player selects one of the items in the quick equip bar using their number keys, the highlighted square will move to that equipped item. When the player is attacked, the life bar and/or the armour bar will go down to show the damage dealt.
