@@ -5,22 +5,27 @@ Our team consists of 4 members:
 
 **Lancelan Pegan anak Roland Sagah** 
 
-PICTURE
+![Lance](https://github.com/Ricktheson/Minecraft/blob/main/Pictures/Lance.jpeg)
+
 2nd year in IT and struggling...
 
 **Hee Wee Yang**
 
 ![Clement](https://github.com/Ricktheson/Minecraft/blob/main/Pictures/Clement.jpeg)
-\n2nd Year, 1st Sem IT Student...
+
+2nd Year, 1st Sem IT Student...
 
 **Rickson Lee Soon**
 
-PICTURE
+![Rickson](https://github.com/Ricktheson/Minecraft/blob/main/Pictures/Rickson.jpeg)
+
 Honarary Dropout Student (Future KFC Employee
 
 **Wilson Chong**
 
-PICTURE
+![Wilson](https://github.com/Ricktheson/Minecraft/blob/main/Pictures/Wilson.jpeg)
+
 Professional Procrastinator
+
 # Overview of Gameplay
 
