@@ -54,3 +54,14 @@ Players then do things like building things, farming, fishing, craft items and m
 Players have a health bar where players die if attacked or take damage. They can respawn every time they die but will lose all their things.
 Players have an objective of beating the Ender Dragon as the final boss but the game doesn't end there as Minecraft is an open world game where players can do whatever they want in the game.
 There is a creative mode where players will have all the resources in the game and not health bar. This mode is just to let users do whatever tehy want without the risk of dying in game.
+
+#Assets
+* The module of different blocks and items in game.
+* The skin layout of the avatar.
+* The module of all mob in game.
+* Sound effect for breaking different block.
+* Sound effect of every mob.
+* Sound effect of placing different block.
+* Sound effect of taking damage.
+* Sound effect of eating, using item in game.
+* Sound effect of unlocking achievements. 
