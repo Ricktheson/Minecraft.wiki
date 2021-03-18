@@ -19,7 +19,7 @@ Our team consists of 4 members:
 
 ![Rickson](https://github.com/Ricktheson/Minecraft/blob/main/Pictures/Rickson.jpeg)
 
-Honarary Dropout Student (Future KFC Employee
+Honarary Dropout Student (Future KFC Employee)
 
 **Wilson Chong**
 
@@ -29,3 +29,8 @@ Professional Procrastinator
 
 # Overview of Gameplay
 
+Minecraft is a 3D sandbox game that has no specific goals to accomplish. It gives its players freedom to choose what they would like to do, from 
+exploring and mining, to building cities and towns with friends, to even fighting bosses that can be summoned into the overworld. 
+The target audience for Minecraft is mainly children and teens, who can spend many hours exploring or building within the game.
+
+Minecraft has a unique visual style. Unlike other, modern games which have upgraded graphics, Minecraft has kept it simple with a retro, pixel art influence. The music is unapologetically similar, with a mix of modern and retro vibes that can make gameplay more climatic.
