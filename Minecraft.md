@@ -34,3 +34,7 @@ exploring and mining, to building cities and towns with friends, to even fightin
 The target audience for Minecraft is mainly children and teens, who can spend many hours exploring or building within the game.
 
 Minecraft has a unique visual style. Unlike other modern games which have upgraded graphics, Minecraft has kept it simple with a retro, pixel art influence. The music is unapologetically similar, with a mix of modern and retro vibes that can make gameplay more climatic.
+
+
+# Game Screen Flow
+[[pictures/Game Screen Flow]]
