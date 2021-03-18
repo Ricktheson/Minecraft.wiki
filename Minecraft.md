@@ -48,6 +48,12 @@ In the inventory menu, the sections of the menu are divided into four parts: the
 
 The ingame screen in Minecraft provides a wide view for the player to see the game world. The lower part of the screen contains hearts to indicate the player’s life, armour symbols to indiciate the player’s armour health, and the quick equip bar for the relevant materials needed by the player. When the player selects one of the items in the quick equip bar using their number keys, the highlighted square will move to that equipped item. When the player is attacked, the life bar and/or the armour bar will go down to show the damage dealt.
 
+![](https://github.com/Ricktheson/Minecraft/blob/main/Pictures/Main%20Menu.png)
+The main menu in Minecraft is simple, with the main buttons indicating for Settings, Singleplayer, Multiplayer and Exit. These buttons will be indented when hovered over and when depressed, they will be lowered. The game then allows the user to go to their chosen setting area or play-mode. This button interaction is an example of user interaction and feedback.
+
+![](https://github.com/Ricktheson/Minecraft/blob/main/Pictures/Options.png)
+The options menu can be accessed by escaping from the main gameplay screen. It shows all the relevant settings needed. As in the other menus, the buttons will be indented when hovered over and lowered when depressed. The slider for FOV also indicates the range allowed for the player to adjust as well as the value setting. The player may also escape back to the gameplay segment by clicking Done. The other information and options are hidden behind setting groups to reduce information overload.
+
 # Gameplay
 The mechanics of this game are simple. Players can control the avatar to walk around the "world" of infinite terrain and differnt biomes to collect resources. The controls are easy to learn where WASD is to move around, spcaebar to jump, shift to crouch, left click to place block or attack and right click to perform other actions.
 Players then do things like building things, farming, fishing, craft items and many more. Players will also need to defend themselves from hostile mob.
