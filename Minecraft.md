@@ -5,25 +5,25 @@ Our team consists of 4 members:
 
 **Lancelan Pegan anak Roland Sagah** 
 
-![Lance](https://github.com/Ricktheson/Minecraft/blob/main/Pictures/Lance.jpeg)
+<img src="https://github.com/Ricktheson/Minecraft/blob/main/Pictures/Lance.jpeg" data-canonical-src="https://github.com/Ricktheson/Minecraft/blob/main/Pictures/Lance.jpeg" width="200"/>
 
 2nd year in IT and struggling...
 
 **Hee Wee Yang**
 
-![Clement](https://github.com/Ricktheson/Minecraft/blob/main/Pictures/Clement.jpeg)
+<img src="https://github.com/Ricktheson/Minecraft/blob/main/Pictures/Clement.jpeg" data-canonical-src="https://github.com/Ricktheson/Minecraft/blob/main/Pictures/Clement.jpeg" width="200"/>
 
 2nd Year, 1st Sem IT Student...
 
 **Rickson Lee Soon**
 
-![Rickson](https://github.com/Ricktheson/Minecraft/blob/main/Pictures/Rickson.jpeg)
+<img src="https://github.com/Ricktheson/Minecraft/blob/main/Pictures/Rickson.jpeg" data-canonical-src="https://github.com/Ricktheson/Minecraft/blob/main/Pictures/Rickson.jpeg" width="200"/>
 
 Honarary Dropout Student (Future KFC Employee)
 
 **Wilson Chong**
 
-![Wilson](https://github.com/Ricktheson/Minecraft/blob/main/Pictures/Wilson.jpeg)
+<img src="https://github.com/Ricktheson/Minecraft/blob/main/Pictures/Wilson.jpeg" data-canonical-src="https://github.com/Ricktheson/Minecraft/blob/main/Pictures/Wilson.jpeg" width="200"/>
 
 Professional Procrastinator
 
