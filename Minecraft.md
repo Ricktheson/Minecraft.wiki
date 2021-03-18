@@ -37,4 +37,4 @@ Minecraft has a unique visual style. Unlike other modern games which have upgrad
 
 
 # Game Screen Flow
-[[pictures/Game Screen Flow]]
+![](https://github.com/Ricktheson/Minecraft/blob/main/Pictures/Game%20Screen%20Flow.jpg)
